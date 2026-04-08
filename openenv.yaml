@@ -1,0 +1,20 @@
+name: RealWorldTasks
+version: "1.0.0"
+description: "Realistic OpenEnv-based environment simulating real-world tasks like email triage, data cleaning, and customer support."
+entry_point: "env.environment:RealWorldEnv"
+
+tags:
+  - openenv
+  - real-world
+  - automation
+
+tasks:
+  - id: email_triage
+    difficulty: easy
+    description: Classify and prioritize incoming emails.
+  - id: data_cleaning
+    difficulty: medium
+    description: Standardize and clean a messy dataset.
+  - id: customer_support
+    difficulty: hard
+    description: Resolve a complex customer support ticket and draft a reply.
